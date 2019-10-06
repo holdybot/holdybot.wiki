@@ -15,7 +15,11 @@ Reservation requests extra buttons:
 Admin can do anything with any reservation request. 
 
 Do a favor: Let system assign the space on that day immediately
+
 Assign: Select from available spaces and assign it to the user manually
-Kick out: Cancel user active reservation.
+
+Kick out: Cancel user active reservation
+
 Back to game: Kick out block the user to make any changes to reservation on that day. You can unblock it by clicking on "Back to game" button
+
 Kick in: If a user was returned to game, they can alter they reservation. You can decide that user should compete for spaces as all other on that day by clicking on "Kick in"

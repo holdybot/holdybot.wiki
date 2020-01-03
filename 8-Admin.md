@@ -1,6 +1,6 @@
 In settings you could defined an admin per each parking/desk area. Such admin is given superpowers.
 
-![](https://github.com/holdybot/holdybot/raw/master/img/admin.png)
+![](https://github.com/holdybot/img/raw/master/img/admin.png)
 
 Yellow icon with 2 persons: Enables/Disables admin menu (the two icons below).
 
@@ -10,7 +10,7 @@ The person and mail button: Show all persons emails
 
 Reservation requests extra buttons:
 
-![](https://github.com/holdybot/holdybot/raw/master/img/admin2.png)
+![](https://github.com/holdybot/img/raw/master/img/admin2.png)
 
 Admin can do anything with any reservation request. 
 

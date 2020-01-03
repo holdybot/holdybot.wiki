@@ -3,4 +3,4 @@ Once you have created and activated your app, you can now login with the same em
 Holdybot does not store usernames and passwords hence you can't create your account.
 If you'll select login by email, check your emailbox which should containt unique one-time link for that allows you to use the app.
 
-![](https://github.com/holdybot/holdybot/raw/master/img/login.png)
+![](https://github.com/holdybot/img/raw/master/img/login.png)

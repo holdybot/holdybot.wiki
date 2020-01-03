@@ -3,7 +3,7 @@ The main work with the app happens in Calendar. A calendar is a timetable for yo
 1) First click -> Make a (yellow) reservation request for a space on that day
 2) Click again -> Cancel the request
 
-![](https://github.com/holdybot/holdybot/raw/master/img/calendar.png)
+![](https://github.com/holdybot/img/raw/master/img/calendar.png)
 
 Once a day, at time specified in Settings, a computation for next day is triggered. If the app decides to assign a space to a reservation request it changes the colour to green and prints the name of the assigned space.
 If there were no free spaces it changes colour to brown.

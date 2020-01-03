@@ -1,6 +1,6 @@
 In "3 Calendar" we mentioned a negative points that are awarded. Things are a bit more complex here :)
 
-![](https://github.com/holdybot/holdybot/raw/master/img/score.png) 
+![](https://github.com/holdybot/img/raw/master/img/score.png) 
 
 First every calendar is defined for an Area and has a Name. In UI this is shown $Area - $Name. All the points we discuss here are summed for whole area. So you can have a calendar per each level in a building if you want but ensure that the fairness is computed on whole building.
 
